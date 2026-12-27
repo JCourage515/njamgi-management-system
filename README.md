@@ -1,4 +1,4 @@
-# Njangi Management System
+# Njangi Management System 
 
 ## Project Description
 This project helps manage Njangi members
