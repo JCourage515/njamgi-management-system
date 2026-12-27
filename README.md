@@ -1,4 +1,4 @@
-# Njangi Management System 
+# Njangi Management System
 
 ## Project Description
 This project helps manage Njangi members
@@ -8,3 +8,6 @@ and their monthly contributions.
 - Register members
 - Record contributions
 - Display members
+## Future Improvements
+- Record member loans
+- Generate contribution reports
